@@ -2,8 +2,18 @@
 
 ## Setup
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+Add [https://jitpack.io](https://jitpack.io) to your repositories in `build.gradle`
 
-## License
+```groovy
+repositories {
+    maven { url "https://jitpack.io" }
+}
+```
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Then, add the [latest release](https://github.com/Incedium/Placeholder/releases) to the dependencies.
+
+```groovy
+dependencies {
+    implementation 'com.github.Incedium:Placeholder:VERSION' // replace VERSION with the lasest mod version
+}
+```
