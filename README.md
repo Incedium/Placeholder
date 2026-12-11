@@ -2,7 +2,7 @@
 
 ## Setup
 
-Add [https://jitpack.io](https://jitpack.io) to your repositories in `build.gradle`
+Add the following to `build.gradle`
 
 ```groovy
 repositories {
@@ -10,10 +10,9 @@ repositories {
 }
 ```
 
-Then, add the [latest release](https://github.com/Incedium/Placeholder/releases) to the dependencies.
-
 ```groovy
 dependencies {
-    implementation 'com.github.Incedium:Placeholder:VERSION' // replace VERSION with the lasest mod version
+    implementation 'com.github.Incedium:Placeholder:VERSION'
 }
 ```
+*Replace VERSION with the [latest release](https://github.com/Incedium/Placeholder/releases) version*
