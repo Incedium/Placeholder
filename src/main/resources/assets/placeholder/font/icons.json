@@ -1,0 +1,31 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "ascent": 7,
+      "chars": [
+        "\uE000\uE001\uE002\uE003\uE004\uE005\uE006\uE007\uE008\uE009\uE010\uE011\uE012\uE013\uE014\uE015",
+        "\uE100\uE101\uE102\uE103\uE104\uE105\uE106\uE107\uE108\uE109\uE110\uE111\uE112\uE113\uE114\uE115"
+      ],
+      "file": "placeholder:font/icons.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 7,
+      "chars": [
+        "|"
+      ],
+      "file": "placeholder:font/bar.png",
+      "height": 10
+    },
+    {
+      "type": "bitmap",
+      "ascent": 7,
+      "chars": [
+        ":"
+      ],
+      "file": "placeholder:font/half_bar.png",
+      "height": 10
+    }
+  ]
+}

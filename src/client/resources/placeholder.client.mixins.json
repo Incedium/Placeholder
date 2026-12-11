@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "incedium.placeholder.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HeldItemRendererMixin",
+		"InGameHudMixin",
+		"PlayerEntityModelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
